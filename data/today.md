@@ -1,14 +1,14 @@
-# GitHub Trending - 2026-11-21
+# GitHub Trending - 2026-12-22
 
 | # | Repository | Language | Stars | Stars today | Description |
 |--:|------------|----------|------:|------------:|-------------|
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | 15,913 | +1,794 | A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 323,667 | +884 | An agentic skills framework & software development methodology that works. |
-| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | 62,026 | +767 | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/ |
-| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | 68,116 | +488 | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
-| 5 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | 18,079 | +261 | Cursor plugin specification and official plugins |
-| 6 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | 206,119 | +999 | Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. |
-| 7 | [nginx/nginx](https://github.com/nginx/nginx) | C | 32,719 | +195 | The official NGINX Open Source repository. |
-| 8 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | C++ | 11,919 | +202 | OpenVINO™ is an open source toolkit for optimizing and deploying AI inference |
-| 9 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | HTML | 69,764 | +582 | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types… |
-| 10 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Python | 71,954 | +566 | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web… |
+| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | 8,517 | +2,494 | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. |
+| 2 | [google/GNM](https://github.com/google/GNM) | Python | 8,144 | +2,300 | An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
+| 3 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | C++ | 12,094 | +568 | A high-performance distributed file system designed to address the challenges of AI training and inference workloads. |
+| 4 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | 7,682 | +457 | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. |
+| 5 | [google/skills](https://github.com/google/skills) | Python | 26,689 | +109 | Agent Skills for Google products and technologies |
+| 6 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Python | 42,364 | +829 | Vibe-Trading: Your Personal Trading Agent |
+| 7 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | Python | 12,485 | +1,024 | the LLM vulnerability scanner |
+| 8 | [google-research/harness2](https://github.com/google-research/harness2) | Python | 32,336 | +516 |  |
+| 9 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | 59,960 | +55 | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool… |
+| 10 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | 4,901 | +1,088 | The #1 Open Source Pentest Harness |
