@@ -1,106 +1,106 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "source": "https://github.com/trending",
   "repos": [
     {
       "rank": 1,
-      "name": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 11059,
-      "forks": 915,
-      "stars_today": 2976
+      "stars": 17938,
+      "forks": 2547,
+      "stars_today": 1026
     },
     {
       "rank": 2,
-      "name": "google/GNM",
-      "url": "https://github.com/google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "language": "Python",
-      "stars": 8943,
-      "forks": 799,
-      "stars_today": 1059
+      "name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "stars": 77527,
+      "forks": 3220,
+      "stars_today": 2386
     },
     {
       "rank": 3,
-      "name": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "language": "C++",
-      "stars": 12528,
-      "forks": 1314,
-      "stars_today": 494
+      "name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": 10137,
+      "forks": 633,
+      "stars_today": 882
     },
     {
       "rank": 4,
-      "name": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars": 8492,
-      "forks": 846,
-      "stars_today": 851
-    },
-    {
-      "rank": 5,
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "language": "Python",
-      "stars": 27141,
-      "forks": 2257,
-      "stars_today": 430
-    },
-    {
-      "rank": 6,
-      "name": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "stars": 54673,
-      "forks": 7815,
-      "stars_today": 539
-    },
-    {
-      "rank": 7,
-      "name": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "Vibe-Trading: Your Personal Trading Agent",
-      "language": "Python",
-      "stars": 43112,
-      "forks": 6795,
-      "stars_today": 744
-    },
-    {
-      "rank": 8,
-      "name": "NVIDIA/garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "description": "the LLM vulnerability scanner",
-      "language": "Python",
-      "stars": 12900,
-      "forks": 1900,
-      "stars_today": 508
-    },
-    {
-      "rank": 9,
-      "name": "google-research/harness2",
-      "url": "https://github.com/google-research/harness2",
-      "description": "",
-      "language": "Python",
-      "stars": 33026,
-      "forks": 3239,
-      "stars_today": 839
-    },
-    {
-      "rank": 10,
       "name": "alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": 60327,
-      "forks": 4676,
-      "stars_today": 419
+      "stars": 61244,
+      "forks": 4736,
+      "stars_today": 455
+    },
+    {
+      "rank": 5,
+      "name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models.",
+      "language": "Python",
+      "stars": 30281,
+      "forks": 6844,
+      "stars_today": 95
+    },
+    {
+      "rank": 6,
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 171665,
+      "forks": 17858,
+      "stars_today": 1963
+    },
+    {
+      "rank": 7,
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 11411,
+      "forks": 1061,
+      "stars_today": 1522
+    },
+    {
+      "rank": 8,
+      "name": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites.",
+      "language": "C",
+      "stars": 3728,
+      "forks": 340,
+      "stars_today": 293
+    },
+    {
+      "rank": 9,
+      "name": "ccch1mneyyy/dsh-TUI",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead.",
+      "language": "TypeScript",
+      "stars": 9637,
+      "forks": 466,
+      "stars_today": 55
+    },
+    {
+      "rank": 10,
+      "name": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "language": "Rust",
+      "stars": 10189,
+      "forks": 602,
+      "stars_today": 281
     }
   ]
 }
