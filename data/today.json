@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "source": "https://github.com/trending",
   "repos": [
     {
@@ -8,99 +8,99 @@
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 17938,
-      "forks": 2547,
-      "stars_today": 1026
+      "stars": 19509,
+      "forks": 2697,
+      "stars_today": 1295
     },
     {
       "rank": 2,
-      "name": "ccch1mneyyy/dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "language": "Dart",
-      "stars": 77527,
-      "forks": 3220,
-      "stars_today": 2386
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 7985,
+      "forks": 762,
+      "stars_today": 519
     },
     {
       "rank": 3,
-      "name": "google-gemini/demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "language": "JavaScript",
-      "stars": 10137,
-      "forks": 633,
-      "stars_today": 882
-    },
-    {
-      "rank": 4,
-      "name": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "stars": 61244,
-      "forks": 4736,
-      "stars_today": 455
-    },
-    {
-      "rank": 5,
-      "name": "mlflow/mlflow",
-      "url": "https://github.com/mlflow/mlflow",
-      "description": "The open source AI engineering platform for agents, LLMs, and ML models.",
-      "language": "Python",
-      "stars": 30281,
-      "forks": 6844,
-      "stars_today": 95
-    },
-    {
-      "rank": 6,
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": 171665,
-      "forks": 17858,
-      "stars_today": 1963
+      "stars": 172913,
+      "forks": 17947,
+      "stars_today": 1280
     },
     {
-      "rank": 7,
+      "rank": 4,
+      "name": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "language": "C++",
+      "stars": 15259,
+      "forks": 2673,
+      "stars_today": 247
+    },
+    {
+      "rank": 5,
       "name": "kalil0321/reverse-api-engineer",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
-      "stars": 11411,
-      "forks": 1061,
-      "stars_today": 1522
+      "stars": 12794,
+      "forks": 1177,
+      "stars_today": 1377
+    },
+    {
+      "rank": 6,
+      "name": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 10993,
+      "forks": 2419,
+      "stars_today": 251
+    },
+    {
+      "rank": 7,
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 26735,
+      "forks": 1747,
+      "stars_today": 910
     },
     {
       "rank": 8,
-      "name": "Gamer92000/echo-dot-assist",
-      "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites.",
-      "language": "C",
-      "stars": 3728,
-      "forks": 340,
-      "stars_today": 293
+      "name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 61856,
+      "forks": 4792,
+      "stars_today": 437
     },
     {
       "rank": 9,
-      "name": "ccch1mneyyy/dsh-TUI",
-      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
-      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead.",
-      "language": "TypeScript",
-      "stars": 9637,
-      "forks": 466,
-      "stars_today": 55
+      "name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": 10744,
+      "forks": 665,
+      "stars_today": 736
     },
     {
       "rank": 10,
-      "name": "pydantic/monty",
-      "url": "https://github.com/pydantic/monty",
-      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "language": "Rust",
-      "stars": 10189,
-      "forks": 602,
-      "stars_today": 281
+      "name": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "language": "Python",
+      "stars": 6443,
+      "forks": 799,
+      "stars_today": 698
     }
   ]
 }
