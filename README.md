@@ -105,11 +105,12 @@ also trigger a deploy manually from the **Actions** tab (`Run workflow`).
 
 ## Latest digest
 
-[2026-12-26](archive/2026-12-26.md)
+[2026-12-27](archive/2026-12-27.md)
 
 ## Archive
 
 <!-- newest first; updated automatically -->
+- [2026-12-27](archive/2026-12-27.md)
 - [2026-12-26](archive/2026-12-26.md)
 - [2026-12-25](archive/2026-12-25.md)
 - [2026-12-23](archive/2026-12-23.md)
